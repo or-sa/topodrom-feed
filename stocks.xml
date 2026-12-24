@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-24T17:51:44+03:00">
+<yml_catalog date="2026-12-24T19:21:41+03:00">
   <shop>
     <name>ТопоДром</name>
     <company>ТопоДром</company>
@@ -47,7 +47,7 @@
       </offer>
       <offer id="СТ560052ДВ">
         <vendorCode>СТ560052ДВ</vendorCode>
-        <count>25</count>
+        <count>24</count>
       </offer>
       <offer id="КП560052КС">
         <vendorCode>КП560052КС</vendorCode>
@@ -191,7 +191,7 @@
       </offer>
       <offer id="СТ560052ЛС">
         <vendorCode>СТ560052ЛС</vendorCode>
-        <count>50</count>
+        <count>49</count>
       </offer>
       <offer id="КП560052КР">
         <vendorCode>КП560052КР</vendorCode>
